@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moonlight Bakes | Artisan Bakery & Cafe</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Internal CSS (Page-specific styling) -->
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #3b261c 0%, #5c3d2e 100%);
+            color: #fff8f0;
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 4px solid #d4a373;
+        }
+        .hero-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        .status-badge {
+            display: inline-block;
+            background-color: #d4a373;
+            color: #2b1d14;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <h1 class="logo">Moonlight <span>Bakes</span></h1>
+            <nav aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="status-badge">Freshly Baked Daily</div>
+                <h2>Baked with warmth, crafted for life’s sweetest moments.</h2>
+                <p style="max-width: 600px; margin: 0 auto 24px auto; font-size: 1.1rem; opacity: 0.9;">
+                    Step into your cozy neighborhood corner for small-batch cupcakes, flaky morning pastries, and custom celebration cakes.
+                </p>
+                <a href="#menu" class="btn">Explore the Menu</a>
+            </div>
+        </section>
+
+        <!-- Section 2: About -->
+        <section id="about" class="section-block">
+            <div class="container">
+                <h2 class="section-title">Our Story</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>Small-Batch Craft</h3>
+                        <p>Every morning at 5:00 AM, our ovens warm up with real butter, rich cocoa, and farm-fresh eggs—no shortcuts or preservatives.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Custom Celebrations</h3>
+                        <p>From birthdays to graduations, we work with you to design bespoke cake centerpieces that taste just as magical as they look.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Cozy Cafe Vibes</h3>
+                        <p>Pair any warm pastry with our house-brewed coffee or spiced chai in a calm space built for catching up or studying.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Interactive Menu -->
+        <section id="menu" class="section-block alt-bg">
+            <div class="container">
+                <h2 class="section-title">Our Menu</h2>
+                <!-- Filter Controls (JS DOM Manipulation) -->
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="cupcakes">Cupcakes</button>
+                    <button class="filter-btn" data-category="pastries">Pastries</button>
+                    <button class="filter-btn" data-category="cakes">Custom Cakes</button>
+                </div>
+
+                <div class="menu-grid" id="menuGrid">
+                    <article class="menu-card" data-category="cupcakes">
+                        <h3>Midnight Velvet Cupcake</h3>
+                        <p>Rich cocoa sponge topped with whipped cream cheese frosting.</p>
+                        <span class="price">Rs. 350</span>
+                    </article>
+                    <article class="menu-card" data-category="cupcakes">
+                        <h3>Salted Caramel Swirl</h3>
+                        <p>Vanilla bean cake filled with warm caramel and buttercream.</p>
+                        <span class="price">Rs. 380</span>
+                    </article>
+                    <article class="menu-card" data-category="pastries">
+                        <h3>Golden Butter Croissant</h3>
+                        <p>Flaky, 27-layer laminated pastry baked until deeply golden.</p>
+                        <span class="price">Rs. 320</span>
+                    </article>
+                    <article class="menu-card" data-category="pastries">
+                        <h3>Dark Chocolate Pain au Chocolat</h3>
+                        <p>Crisp pastry folded around two batons of bittersweet chocolate.</p>
+                        <span class="price">Rs. 400</span>
+                    </article>
+                    <article class="menu-card" data-category="cakes">
+                        <h3>Belgian Fudge Celebration Cake</h3>
+                        <p>Three-tier chocolate sponge layered with silky dark ganache (2 lb).</p>
+                        <span class="price">Rs. 3,800</span>
+                    </article>
+                    <article class="menu-card" data-category="cakes">
+                        <h3>Strawberry Shortcake</h3>
+                        <p>Light vanilla sponge with fresh strawberries and Chantilly cream (2 lb).</p>
+                        <span class="price">Rs. 3,500</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Contact & Order Form -->
+        <section id="contact" class="section-block">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title" style="text-align: left;">Visit or Message Us</h2>
+                    <p><strong>Address:</strong> Street 4, Shahbaz Commercial, DHA Phase 6, Karachi</p>
+                    <p><strong>Hours:</strong> Daily, 9:00 AM – 11:00 PM</p>
+                    <p><strong>Phone:</strong> +92 300 555 0198</p>
+                    <p><strong>Email:</strong> hello@moonlightbakes.example</p>
+                </div>
+
+                <form id="contactForm" class="contact-form" novalidate>
+                    <h3>Send an Inquiry</h3>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="e.g., Ali Khan">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="e.g., ali@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Order Details / Message</label>
+                        <textarea id="message" rows="4" placeholder="Tell us about your custom cake or inquiry..."></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                    <p id="formFeedback" class="feedback" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Moonlight Bakes. Built with HTML5, CSS3, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
